@@ -4,4 +4,4 @@
 // Endereço da ponte rodando no notebook do Railson (túnel
 // gratuito da Cloudflare). Muda a cada vez que ele liga a
 // ponte com ./ligar.sh — atualizar aqui antes de cada live.
-window.PONTE_URL = "https://now-notify-analyst-pumps.trycloudflare.com";
+window.PONTE_URL = "https://sega-shield-kenneth-stamps.trycloudflare.com";
